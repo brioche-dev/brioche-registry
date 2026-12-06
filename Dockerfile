@@ -1,4 +1,4 @@
-FROM docker.io/library/rust:1.100.0-slim-trixie AS builder
+FROM docker.io/library/rust:1.100.1-slim-trixie AS builder
 
 RUN set -eux; \
     apt-get update; \
